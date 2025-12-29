@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jwalasri - AI/ML Engineer Resume</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.4;
+            margin: 0;
+            padding: 20px;
+        }
+       .resume-container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+       .header {
+            text-align: center;
+            border-bottom: 2px solid #004d99;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+       .header h1 {
+            margin: 0;
+            color: #004d99;
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+       .contact-info {
+            font-size: 14px;
+            margin-top: 8px;
+        }
+       .contact-info a {
+            color: #333;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+       .section-title {
+            color: #004d99;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+       .job {
+            margin-bottom: 12px;
+        }
+       .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+       .job-title {
+            font-weight: bold;
+            font-size: 15px;
+        }
+       .company {
+            font-style: italic;
+            font-weight: 600;
+        }
+       .date {
+            font-size: 13px;
+            color: #666;
+        }
+        ul {
+            list-style-type: disc;
+            margin: 0;
+            padding-left: 18px;
+            font-size: 13px;
+        }
+        li {
+            margin-bottom: 3px;
+        }
+       .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-size: 13px;
+            gap: 10px;
+        }
+       .skill-category {
+            font-weight: bold;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-container">
+
+    <div class="header">
+        <h1>Jwalasri</h1>
+        <div class="contact-info">
+            <span>+1 (513) 462 8092</span> |
+            <a href="mailto:jwalasriyerramsetti@gmail.com">jwalasriyerramsetti@gmail.com</a> |
+            <span>Cincinnati, OH</span>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="section-title">Professional Summary</div>
+        <p style="font-size: 13px; margin: 0;">
+            Results-driven <strong>Gen AI & ML Engineer</strong> with 3+ years of experience designing scalable data pipelines and predictive models for FinTech, Healthcare, and Retail sectors. Expertise in <strong>Real-Time Forecasting</strong>, <strong>Retrieval-Augmented Generation (RAG)</strong>, and <strong>MLOps</strong>. Proven track record of reducing latency and improving forecast accuracy by leveraging hybrid architectures (Rule-based + ML) and cloud-native technologies (AWS, Kafka, Spark).
+        </p>
+
+        <div class="section-title">Technical Skills</div>
+        <div class="skills-grid">
+            <div>
+                <span class="skill-category">Languages & Core:</span> Python, PySpark, Scala, SQL.<br>
+                <span class="skill-category">ML & GenAI:</span> TensorFlow, PyTorch, XGBoost, LangChain, RAG, Hugging Face.<br>
+            </div>
+            <div>
+                <span class="skill-category">Data Engineering:</span> Apache Kafka, Spark Structured Streaming, Airflow, Feature Stores.<br>
+                <span class="skill-category">Cloud & DevOps:</span> AWS (SageMaker, Lambda, S3), Docker, Kubernetes, Jenkins, MLflow.
+            </div>
+        </div>
+
+        <div class="section-title">Professional Experience</div>
+
+        <div class="job">
+            <div class="job-header">
+                <div><span class="job-title">AI/ML Engineer (Financial Systems)</span> – <span class="company">Confidential FinTech Client</span></div>
+                <span class="date">Jan 2025 – Present</span>
+            </div>
+            <ul>
+                <li><strong>Pipeline Architecture:</strong> Architected a real-time cash flow forecasting engine processing 50k+ daily transactions for SMB liquidity planning; improved forecast accuracy by <strong>25%</strong> over baseline moving averages.</li>
+                <li><strong>Hybrid Modeling:</strong> Designed a "Hybrid Intelligence" model combining deterministic logic for recurring payments (rent/payroll) with <strong>XGBoost regression</strong> for variable spend, ensuring high trust and explainability.</li>
+                <li><strong>Data Engineering:</strong> Built an ingestion layer using <strong>Apache Kafka</strong> and <strong>Spark Structured Streaming</strong> to normalize messy bank feeds and categorize transactions in near real-time.</li>
+                <li><strong>MLOps & Reliability:</strong> Implemented <strong>Evidently AI</strong> for drift detection to alert on seasonal spending shifts, reducing model decay. Deployed via <strong>FastAPI</strong> with <100ms latency.</li>
+                <li><strong>Feature Store:</strong> Engineered sliding-window features (e.g., 30-day burn rate, income velocity) stored in a low-latency Feature Store to resolve training-inference skew.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div><span class="job-title">Machine Learning Engineer</span> – <span class="company">Secure Life Insurance</span></div>
+                <span class="date">Jan 2024 – Dec 2024</span>
+            </div>
+            <ul>
+                <li>Developed an end-to-end <strong>Customer Churn Prediction</strong> system using Ensemble methods (Random Forest/Gradient Boosting), enabling proactive retention strategies for high-risk policyholders.</li>
+                <li>Engineered critical features from disparate data sources (demographics, claims history, interaction logs), performing extensive EDA to identify key churn drivers.</li>
+                <li>Optimized model hyperparameters using cross-validation, achieving robust performance metrics (AUC-ROC > 0.85) in production.</li>
+                <li>Automated the retraining pipeline using <strong>Apache Airflow</strong> to accommodate evolving customer behavior patterns and ensure long-term model viability.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div><span class="job-title">Data Scientist</span> – <span class="company">Kohler</span></div>
+                <span class="date">Mar 2022 – Mar 2023</span>
+            </div>
+            <ul>
+                <li>Led the "Growth Accelerator" initiative, building a recommendation engine (Collaborative Filtering) that identified cross-selling opportunities to increase Customer Lifetime Value (CLV).</li>
+                <li>Collaborated with engineering teams to embed models into the eCommerce platform, utilizing <strong>A/B testing</strong> to validate a measurable uplift in conversion rates.</li>
+                <li>Designed interactive dashboards to visualize customer segments and purchasing trends, translating complex model outputs into actionable business strategies.</li>
+            </ul>
+        </div>
+
+        <div class="section-title">Education</div>
+        <div class="job-header" style="margin-bottom: 2px;">
+            <div><strong>Master of Science, Information Technology</strong> | University of Cincinnati</div>
+            <span class="date">Dec 2024</span>
+        </div>
+        <div class="job-header">
+            <div><strong>Bachelor of Technology, Computer Science</strong> | MLRIT</div>
+            <span class="date">May 2023</span>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
